@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-chaser"
+version = "0.1.0"
+description = "Offline-first PDF invoice renamer, overdue receivables ledger, and human-gated follow-up drafter (EN/TR)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "HexaForge (i42239059-wq)"}]
+keywords = ["invoice", "pdf", "freelance", "receivables", "automation", "local-first"]
+
+[project.scripts]
+invoice-chaser = "invoice_chaser.cli:main"
+invoice-chaser-web = "invoice_chaser.web:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
